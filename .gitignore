@@ -1,0 +1,15 @@
+# Datos, resultados e informes no se versionan
+datos/
+resultados/
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+*.png
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
