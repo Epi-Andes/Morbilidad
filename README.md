@@ -1,4 +1,4 @@
-# Morbilidad y contaminación del aire en Bogotá: series de tiempo DLNM
+# Análisis de efectos a corto plazo de la contaminación del aire sobre la morbilidad 
 
 Scripts del componente de morbilidad del Producto 1.3 (Breathe Cities). Estiman la asociación de corto plazo entre PM2.5, PM10, NO2, O3, SO2 y CO y las personas atendidas por causas respiratorias y circulatorias en consulta externa (CE), urgencias (URG) y hospitalización (HOSP), 2010-2023 sin 2020-2021. Son los scripts originales de Astrid Berena Herrera López, con rutas relativas y comentarios.
 
